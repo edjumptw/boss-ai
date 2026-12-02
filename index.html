@@ -109,6 +109,12 @@ button,input,select,textarea{font:inherit;color:inherit}
 .split b{display:block;font-size:1.2rem;line-height:1.4}
 .split p{margin-top:6px;color:var(--ink-soft);line-height:1.65}
 .split li:last-child{background:#fff8ea;outline:2px solid var(--amber);outline-offset:-2px}
+.split.even li:last-child{background:var(--tint);outline:none}
+.band-tint .split li{background:var(--page)}
+.band-tint .split.even li:last-child{background:var(--page);outline:none}
+.subhead{font-family:var(--serif);font-weight:900;font-size:clamp(1.35rem,3.2vw,1.85rem);line-height:1.35;margin-top:48px}
+.band a.ext{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
 .chief .bot{width:40px;height:40px;margin-bottom:8px}
 .center .chief .bot{margin-left:auto;margin-right:auto}
 @media (min-width:880px){.split{grid-template-columns:repeat(3,1fr);gap:16px}}
@@ -417,9 +423,39 @@ button,input,select,textarea{font:inherit;color:inherit}
     <ol class="split">
       <li><i class="bot" data-bot="ops"></i><b>團隊先做完</b><p>登記名單、查資料、寫初稿、剪短片，每一步都留下來源，你隨時可以翻。</p></li>
       <li><i class="bot" data-bot="str"></i><b>把關的先驗收</b><p>資料漏了、來源沒附、登入卡住，先查清楚、先退回，不拿半成品煩你。</p></li>
-      <li><i class="bot" data-bot="you"></i><b>最後才找你</b><p>花錢、以你的名義對外發言、需要你登入，這三種事一定先問你。</p></li>
+      <li><i class="bot" data-bot="you"></i><b>最後才找你</b><p>發送、花錢、刪除、發布，這四種事一定先問你。</p></li>
     </ol>
     <p class="note">軟體另計：Grok Premium 每月 US$30（約 NT$1,000），費用說明在下方。</p>
+    <h3 class="subhead">資料怎麼保管</h3>
+    <ol class="split">
+      <li><i class="bot" data-bot="ops"></i><b>一人一台機器</b><p>每位學員用自己的雲端電腦，只有你的 Bot 能用。</p></li>
+      <li><i class="bot" data-bot="str"></i><b>密碼留在你這邊</b><p>帳號密碼留在你自己的登入工作階段，不用把密碼寫進 Bot。</p></li>
+      <li><i class="bot" data-bot="you"></i><b>先問再做</b><p>發送、花錢、刪除、發布，這四種事一定先問你。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band band-tint" aria-labelledby="can-title">
+  <div class="wrap">
+    <h2 id="can-title">Grok Bot 是會做事的 AI 同事</h2>
+    <p class="band-lead">它會在 Slack、Teams 裡跟你一起工作，也會主動先把事情做起來。課堂上，我們仍用台灣老闆熟悉的信箱、行事曆和 LINE 來實作。</p>
+    <ol class="split even">
+      <li><i class="bot" data-bot="ops"></i><b>每個 Bot 有自己的電腦</b><p>你幫它登入一次，它就能像你一樣操作網站和軟體。</p></li>
+      <li><i class="bot" data-bot="str"></i><b>示範一次，它就會了</b><p>你示範一次流程，它會記住步驟，之後自己做。</p></li>
+      <li><i class="bot" data-bot="mkt"></i><b>可以進會議</b><p>它可以加入 Google Meet、Zoom 或 Teams 的會議，聽完再幫你跟進。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="cases-title">
+  <div class="wrap">
+    <h2 id="cases-title">官網公開的導入例子</h2>
+    <p class="band-lead">以下數字來自 <a class="ext" href="https://grok.com/product/bot" rel="noopener">Grok Bot 官方網站</a>，是他們公開的案例，不是這堂課學員的成果。</p>
+    <ol class="split even">
+      <li><b>客服</b><p>94% 的工單不用真人處理。</p></li>
+      <li><b>財務</b><p>發票付款從 10 天縮到 30 分鐘。</p></li>
+      <li><b>業務</b><p>報價從 3 天縮到 3 分鐘以內。</p></li>
+    </ol>
   </div>
 </section>
 
@@ -703,11 +739,11 @@ button,input,select,textarea{font:inherit;color:inherit}
       <details><summary>一天做得完嗎？</summary><p>當天會做好 AI 營運長、裝好 AI 策略長，再從營收長、行銷長、財務長選一位現場做出來。另外兩位給你範本，回去照著做。</p></details>
       <details><summary>有人推薦我來，怎麼報名？</summary><p>報名表的「報名方式」選「有推薦人」，填上推薦你的 BNC 會員的稱呼和手機，送出後會出現 NT$4,800 的付款按鈕。行政會核對推薦人，不符的話會請你補差額或全額退款。</p></details>
       <details><summary>兩人同行怎麼報名？</summary><p>報名表選「兩人同行」，填上同行者的稱呼和手機，兩位每人 NT$4,800。BNC 會員價不跟兩人同行優惠疊加。</p></details>
-      <details><summary>一定要買 Grok Premium 嗎？</summary><p>要。Grok Bot 包含在 Premium（US$30／月，未稅）、Super、Ultra 方案，以官方網站 x.ai/bot 公布的方案為準。建議上課前先開通，當天就能直接做。</p></details>
+      <details><summary>一定要買 Grok Premium 嗎？</summary><p>要。Grok Bot 包含在 Premium（US$30／月，未稅）、Super、Ultra 方案，以官方網站 <a class="ext" href="https://grok.com/product/bot" rel="noopener">grok.com/product/bot</a> 公布的方案為準。建議上課前先開通，當天就能直接做。</p></details>
       <details><summary>Mac 和 Windows 都可以嗎？</summary><p>都可以，上課請帶筆電。</p></details>
       <details><summary>Bot 可以接 LINE 嗎？</summary><p>可以串 LINE 官方帳號。這不是 Grok 官方內建的連接，要用 LINE 官方帳號的 API 另外設定。課堂上會示範，詳細做法寫在操作手冊。</p></details>
-      <details><summary>公司資料放進去安全嗎？</summary><p>每位學員都用自己的帳號。銀行帳密、身分證字號和員工薪資明細不要放進去。</p></details>
-      <details><summary>AI 策略長之後會自動更新嗎？</summary><p>你帶走的是上課當天的版本，不會自動更新。</p></details>
+      <details><summary>公司資料放進去安全嗎？</summary><p>每位學員都用自己的帳號，也是一人一台機器，只有你的 Bot 能用。密碼留在你自己的登入工作階段，不用寫進 Bot。發送、花錢、刪除、發布前一定先問你。銀行帳密、身分證字號和員工薪資明細，請不要放進去。</p></details>
+      <details><summary>AI 策略長之後會自動更新嗎？</summary><p>你帶走的課堂範本，是上課當天的版本，不會自動改版。不過 Bot 用得越久，會累積記憶，也會越懂你的公司。</p></details>
       <details><summary>BNC 會員價怎麼申請？</summary><p>報名表勾選 BNC 會員，送出後會出現 NT$3,600 的付款按鈕。行政會核對會員身分，不符資格的話會全額退款，再請你用一般價報名。</p></details>
       <details><summary>怎麼付款？可以開公司發票嗎？</summary><p>送出報名資料後直接刷卡付款。付款時可以選二聯或三聯式電子發票，公司請選三聯式並填統一編號，發票會寄到你的 Email。想用匯款，請用 LINE 跟行政說。</p></details>
       <details><summary>報名後不能來，可以退費嗎？</summary><p>12/23（三）前取消全額退費，之後不退，但可以把名額轉讓給別人。</p></details>
