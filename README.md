@@ -1,7 +1,4 @@
-# 老闆 AI 工作坊｜報名頁
+# boss-ai
+12/30 老闆 AI 工作坊課程頁已搬到 https://edjumptw.github.io/me/boss-ai/（原始碼在 edjumptw/me 的 boss-ai/）。
 
-12/30（三）09:00–16:00 高雄實體工作坊的報名頁。
-
-- `index.html`：單一檔案，照片已內嵌。
-- 報名資料送到 Google Apps Script，寫進「報名總表」的「老闆AI工作坊」分頁。
-- 送出後依報名方式顯示對應的 Portaly 付款連結（一般價、兩人同行、BNC 會員價），設定在 `CONFIG.pay`。
+這裡的 index.html 只做自動轉址，保留舊連結。舊版內容在 git 記錄裡。
